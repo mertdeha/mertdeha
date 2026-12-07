@@ -1,5 +1,5 @@
 <h1 align="center">Mert Deha Karayel</h1>
-<h3 align="center">Computer Engineer Undergraduate Student</h3>
+<h3 align="center">Computer Engineering Undergraduate Student</h3>
 
 - **mertdehakarayel@gmail.com**
 
